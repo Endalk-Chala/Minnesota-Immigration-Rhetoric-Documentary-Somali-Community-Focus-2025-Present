@@ -1,115 +1,95 @@
-# Minnesota Immigration Rhetoric and Fraud Coverage Archive (Somali Community Focus)
+# Minnesota Immigration Rhetoric and Fraud Coverage Archive
 
-*A documentary-style public archive of Somali immigration rhetoric and fraud coverage in Minnesota (2022–Present).*
+## Somali community focus · 2022–present
 
----
+**Status:** Ongoing public research archive  
+**Maintainer:** Endalkachew H. Chala
 
-## 📑 Table of Contents
-1. [Purpose](sections/1_purpose.md)
-2. [Overview](sections/2_overview.md)
-3. [Repository Structure](sections/3_repository_structure.md)
-4. [Key Analytical and Research Topics](sections/4_key_topics.md)
-5. [Public Contribution](sections/5_public_contribution.md)
-6. [License & Citation](sections/6_license_citation.md)
-7. [Disclaimer](sections/7_disclaimer.md)
-8. [How to Submit an Issue or Pull Request](sections/8_contribution_guidelines.md)
-9. [Technical Resources](sections/9_technical_resources.md)
+## Purpose
 
----
+This repository documents publicly available media coverage, political rhetoric, government statements, and community responses related to Somali immigration, public-funding fraud coverage, and associated policy debates in Minnesota.
 
-Maintainer: **Endalkachew H. Chala**  
-🕓 **Timeframe:** 2022–Present  
-🎯 **Focus:** Somali community media representation in Minnesota
-# 1. Purpose
+The archive is designed as a research and documentation resource rather than an accusation or investigative finding. Its purpose is to preserve a verifiable record of how narratives evolve across journalism, politics, public agencies, advocacy organizations, and digital platforms.
 
-- Collect, organize, and preserve publicly available information related to **media coverage of Somali immigration and public funding fraud cases in Minnesota (2022–Present)**.
-- Document how public discourse evolves across **news outlets, political organizations, government authorities, and community groups**.
-- Establish a **verifiable timeline** of how Somali communities are **covered and portrayed** in local and national media.
-- Consolidate coverage from sources such as **Star Tribune, MPR News, Sahan Journal, St. Paul Pioneer Press, MinnPost, Alpha News, AP, Reuters, CBS (WCCO 4), ABC (KSTP 5), NBC (KARE 11), FOX (KMSP 9), PBS (TPT 2)**, as well as digital platforms like **YouTube, Threads, X (formerly Twitter), and TikTok**.
-- Provide a centralized, evidence-based archive for **journalists, researchers, policymakers, and community advocates**.
-- Preserve statements and analyses by **community organizations, advocacy groups, and Minnesota officials** regarding **Temporary Protected Status (TPS)** and related **immigration issues and fraud investigations** in Minnesota.
-# 2. Overview
+## Scope
 
-Since 2022, Minnesota has seen renewed national attention around Somali — from **immigration policy debates** (TPS and refugee programs) to **high-profile fraud and accountability stories** (e.g., *Feeding Our Future*).  
+The archive tracks material related to:
 
-This repository is a documentary archive that documents how these issues are covered across public forums and how rhetoric around immigration, integrity, and accountability interacts with news coverage, political discourse, and community responses.  
-# 3. Repository Structure
+- Somali immigration and refugee-policy rhetoric;
+- Temporary Protected Status and resettlement debates;
+- coverage of high-profile fraud and accountability cases;
+- political and institutional statements;
+- community and advocacy responses;
+- media framing and representation; and
+- amplification across digital and social platforms.
 
-All main content is located in the `/data/` directory.
+## Source types
 
-- **data/**
-  - **immigration_rhetoric/**
-    - `news/` — News reports, op-eds, and broadcast transcripts  
-    - `political_statements/` — Statements from officials, agencies, or campaigns  
-    - `community_responses/` — NGO and advocacy statements, public meetings  
-    - `metadata.csv`
-  - **fraud_and_scams/**
-    - `news/` — Coverage of fraud and scam stories  
-    - `court_documents/` — Publicly accessible filings and verdicts  
-    - `community_reactions/` — Community or advocacy statements  
-    - `metadata.csv`
-  - `combined_timeline.csv`
+Sources may include:
 
-# 4. Key Analytical and Research Topics
+- local and national news coverage;
+- broadcast reporting;
+- official government statements;
+- public court documents;
+- political statements;
+- nonprofit and community-organization responses; and
+- publicly accessible social-media material.
 
-This archive curates documentation on the following:
+The archive prioritizes verifiable, attributable sources and records provenance wherever possible.
 
-- **Evolution of Somali immigration rhetoric** in Minnesota news and political discourse (2022–Present)
-- **Media framing and coverage patterns** related to Somali-linked fraud cases
-- **Policy communication** around TPS and resettlement programs
-- Intersection of **immigration narratives, accountability, and trust**
-- **Representation and visibility** of Somali community organizations and civic leadership
-- **Online discourse** across social-media platforms and its amplification in digital media
-- **Comparative coverage** across local and national outlets
-# 5. Public Contribution
+## Repository structure
 
-Contributions are welcome from **community members**, **journalists**, and **researchers**:
+```text
+data/
+├── immigration_rhetoric/
+│   ├── news/
+│   ├── political_statements/
+│   ├── community_responses/
+│   └── metadata.csv
+├── fraud_and_scams/
+│   ├── news/
+│   ├── court_documents/
+│   ├── community_reactions/
+│   └── metadata.csv
+└── combined_timeline.csv
+```
 
-- Add new news reports, official statements, or community responses  
-- Correct metadata or update links  
-- Provide summaries, thematic tags, or visual analyses  
-- Translate or annotate relevant coverage  
+Additional documentation is organized in the `sections/` directory.
 
-If you’re new to GitHub, use **Issues** to suggest additions or corrections.
-# 6. License & Citation
+## Research themes
 
-This repository operates under a **dual-license model**:
+The archive supports research on:
 
-- **Original content** (timeline curation, metadata): Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)  
-- **Quoted materials** (news reports, videos, government docs): Copyright remains with original authors; archived here under fair use for educational and documentary purposes.  
+- immigration rhetoric and public discourse;
+- media framing of Somali communities;
+- communication around fraud, accountability, and trust;
+- representation of immigrant and refugee communities;
+- policy communication;
+- community response and civic leadership; and
+- local-to-national amplification of Minnesota narratives.
 
-### Citation Example
-> Source: *Minnesota Immigration Rhetoric and Fraud Coverage Archive (Somali Community Focus)*  
-> URL: [https://github.com/Endalk-Chala/Minnesota-Immigration-Rhetoric-and-Fraud-Coverage-Archive-Somali-Community-Focus](https://github.com/Endalk-Chala/Minnesota-Immigration-Rhetoric-and-Fraud-Coverage-Archive-Somali-Community-Focus)  
-> License: CC BY-SA 4.0
-# 7. Disclaimer
+## Documentation principles
 
-This repository includes only **publicly verifiable information**.
+This repository follows four basic principles:
 
-- No unverified rumors or personal data are included.  
-- The goal is **documentation and transparency**, not accusation or speculation.  
-- All entries reflect how narratives appeared in **publicly accessible sources**.
-# 8. How to Submit an Issue or Pull Request
+1. **Verification:** entries should be traceable to publicly available sources.
+2. **Context:** documentation should distinguish reporting, allegation, official finding, opinion, and community response.
+3. **Minimization:** unnecessary personal information should not be reproduced.
+4. **Neutral archival description:** inclusion in the archive does not imply endorsement of a claim or narrative.
 
-## Submitting an Issue
-1. Go to **Issues → New Issue**.  
-2. Provide:  
-   - Description of new or corrected information  
-   - Source URL(s)  
-   - Suggested section (Immigration Rhetoric or Fraud Coverage)  
-3. Submit for review.  
+## Contributions
 
-**Use Issues for:**  
-- Adding new media links or documents  
-- Reporting broken links or duplicates  
-- Suggesting improvements or metadata updates  
+Corrections, missing sources, metadata improvements, and additional verifiable material can be suggested through GitHub Issues or pull requests. Contributions should include source links and enough context to verify the proposed addition.
 
-## Submitting a Pull Request
-1. **Fork** this repository and create a branch.  
-2. Make edits (add news, metadata, etc.).  
-3. **Submit a Pull Request** with:  
-   - Summary of changes  
-   - Modified files  
-   - Source links or rationale  
-4. I will review and merge if appropriate.
+## License and third-party material
 
+Original metadata, timelines, and curatorial material are shared under the repository’s stated license. Copyright in news articles, videos, court documents, social-media posts, and other third-party materials remains with the original rights holders. Where possible, the archive records links and metadata rather than reproducing copyrighted works.
+
+## Citation
+
+> Chala, Endalkachew H. (maintainer). *Minnesota Immigration Rhetoric and Fraud Coverage Archive: Somali Community Focus*. GitHub. https://github.com/Endalk-Chala/Minnesota-Immigration-Rhetoric-and-Fraud-Coverage-Archive-Somali-Community-Focus
+
+## Maintainer
+
+**Endalkachew H. Chala**  
+[ORCID](https://orcid.org/0000-0001-6210-6706) · [Academic website](https://endalk-chala.github.io/) · [GitHub](https://github.com/Endalk-Chala)
